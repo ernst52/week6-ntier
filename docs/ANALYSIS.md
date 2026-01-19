@@ -582,29 +582,28 @@ Trigger/เงื่อนไข:
 ## 📸 Screenshots
 
 ### Screenshot 1: Services Status
-```
-(แนบรูป: sudo systemctl status postgresql nginx + pm2 status)
-```
+
+<img width="1272" height="766" alt="image" src="https://github.com/user-attachments/assets/e3a0c0a3-5d3b-4b6f-9c49-4d411c986f3c" />
+
 
 ### Screenshot 2: HTTPS in Browser
-```
-(แนบรูป: Browser แสดง https://taskboard.local พร้อม lock icon)
-```
+
+<img width="1870" height="942" alt="image" src="https://github.com/user-attachments/assets/205e906a-93cb-440d-9118-d38fd214eee1" />
 
 ### Screenshot 3: API Response
-```
-(แนบรูป: curl -k https://taskboard.local/api/tasks)
-```
+
+<img width="1006" height="890" alt="image" src="https://github.com/user-attachments/assets/ee9436b4-0140-431a-b147-58babfce414c" />
 
 ### Screenshot 4: Task Board UI Working
-```
-(แนบรูป: หน้า Task Board พร้อม tasks)
-```
+
+<img width="1748" height="813" alt="image" src="https://github.com/user-attachments/assets/b4e66c62-f817-412f-87a1-895c3c507d3e" />
 
 ### Screenshot 5: Create/Edit Task
-```
-(แนบรูป: สร้างหรือแก้ไข task)
-```
+
+<img width="1742" height="795" alt="image" src="https://github.com/user-attachments/assets/1fcc5376-ddb1-4095-845e-66b45c5661f8" />
+<img width="682" height="563" alt="image" src="https://github.com/user-attachments/assets/ef56c298-340d-4b57-86b6-e963ba024934" />
+
+
 
 ---
 
